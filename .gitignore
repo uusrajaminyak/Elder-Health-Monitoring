@@ -1,4 +1,17 @@
+# Environment files
 .env
 *.env
-*.yml
-!.github/workflows/*.yml # Perkecualian jika ada workflow CI/CD non-rahasia
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.log
